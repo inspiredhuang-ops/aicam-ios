@@ -1,0 +1,12 @@
+{
+  "appId": "com.aicam.camera",
+  "appName": "TikCam",
+  "loggingBehavior": "none",
+  "webDir": "www",
+  "backgroundColor": "#000000",
+  "ios": {
+    "scheme": "TikCam",
+    "contentInset": "always",
+    "limitsNavigationsToAppBoundDomains": true
+  }
+}
